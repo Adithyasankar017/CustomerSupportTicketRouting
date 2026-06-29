@@ -1,0 +1,30 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeWay Help Centre</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=9">
+</head>
+<body>
+  <main class="stage stage-home">
+    <header class="hero" aria-label="WeWay Help Centre">
+      <a class="home-hit" href="{{ url_for('home') }}" aria-label="Home"></a>
+    </header>
+
+    <section class="ticket-card" aria-label="Raise your Ticket">
+      <img class="ticket-art" src="{{ url_for('static', filename='images/ticket.jpg') }}" alt="Ticket">
+      <h1>Raise your Ticket</h1>
+      <a class="green-button button-main" href="{{ url_for('ticket') }}">HERE --&gt;</a>
+    </section>
+
+  </main>
+</body>
+</html>
+
+
+
+
+
+
+

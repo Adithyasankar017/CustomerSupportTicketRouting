@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeWay Help Centre - Ticket</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=9">
+</head>
+<body>
+  <main class="stage stage-ticket">
+    <header class="hero" aria-label="WeWay Help Centre">
+      <a class="home-hit" href="{{ url_for('home') }}" aria-label="Home"></a>
+    </header>
+
+    <form class="query-card" action="{{ url_for('predict') }}" method="post">
+      <h1>Type your query</h1>
+      <input name="ticket" aria-label="Enter your message" placeholder="Enter your message here..." autocomplete="off" required>
+      <div class="actions">
+        <button class="green-button" type="reset">CLEAR --&gt;</button>
+        <button class="green-button" type="submit">SUBMIT--&gt;</button>
+      </div>
+    </form>
+
+    <section class="loader" aria-label="Processing your request" aria-live="polite">
+      <img src="{{ url_for('static', filename='images/processing.gif') }}" alt="Processing">
+      <p>Processing your request....</p>
+    </section>
+
+    <footer>2026 @Copyright</footer>
+  </main>
+  <script src="{{ url_for('static', filename='js/ticket-form.js') }}?v=9"></script>
+</body>
+</html>
+
+
+
